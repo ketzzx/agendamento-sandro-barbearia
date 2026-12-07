@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agendamento | Sandro Barbearia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="cabecalho">
+        <div class="logo">SANDRO <span>BARBEARIA</span></div>
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="index.html#servicos">Serviços</a>
+        </nav>
+    </header>
+
+    <main class="pagina-agendamento">
+        <section class="formulario-agendamento">
+            <p class="subtitulo">SEU MOMENTO, SEU ESTILO</p>
+            <h1>Agende seu horário</h1>
+            <p class="texto-formulario">
+                Preencha os dados abaixo para solicitar seu agendamento.
+            </p>
+
+            <form action="confirmacao.html" method="get">
+
+                <label for="nome">Nome completo</label>
+                <input type="text" id="nome" name="nome"
+                    placeholder="Digite seu nome" required>
+
+                <label for="telefone">Telefone</label>
+                <input type="tel" id="telefone" name="telefone"
+                    placeholder="(11) 99999-9999" required>
+
+                <label for="servico">Escolha o serviço</label>
+                <select id="servico" name="servico" required>
+                    <option value="">Selecione um serviço</option>
+                    <option value="Corte tradicional">Corte tradicional - R$ 35,00</option>
+                    <option value="Barba">Barba - R$ 25,00</option>
+                    <option value="Corte + Barba">Corte + Barba - R$ 50,00</option>
+                </select>
+
+                <label for="data">Data desejada</label>
+                <input type="date" id="data" name="data" required>
+
+                <label for="horario">Horário desejado</label>
+                <select id="horario" name="horario" required>
+                    <option value="">Selecione um horário</option>
+                    <option value="09:00">09:00</option>
+                    <option value="10:00">10:00</option>
+                    <option value="11:00">11:00</option>
+                    <option value="13:00">13:00</option>
+                    <option value="14:00">14:00</option>
+                    <option value="15:00">15:00</option>
+                    <option value="16:00">16:00</option>
+                    <option value="17:00">17:00</option>
+                </select>
+
+                <button type="submit" class="botao botao-formulario">
+                    CONFIRMAR AGENDAMENTO
+                </button>
+
+            </form>
+
+            <a href="index.html" class="voltar">← Voltar para o início</a>
+        </section>
+    </main>
+
+</body>
+</html>

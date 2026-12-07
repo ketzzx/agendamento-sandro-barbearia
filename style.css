@@ -1,0 +1,387 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #111111;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+}
+
+/* CABEÇALHO */
+.cabecalho {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background-color: #080808;
+    border-bottom: 1px solid #292929;
+}
+
+.logo {
+    color: #D4AF37;
+    font-size: 23px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: #ffffff;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #D4AF37;
+}
+
+/* INÍCIO */
+.inicio {
+    text-align: center;
+    padding: 120px 20px;
+    background: linear-gradient(180deg, #171717, #111111);
+}
+
+.subtitulo {
+    color: #D4AF37;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.inicio h1 {
+    font-size: 52px;
+    margin-bottom: 20px;
+}
+
+.inicio h1 span {
+    color: #D4AF37;
+}
+
+.descricao {
+    color: #bbbbbb;
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 550px;
+    margin: 0 auto 35px;
+}
+
+.botao {
+    display: inline-block;
+    background-color: #D4AF37;
+    color: #111111;
+    padding: 16px 32px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background-color: #f0cf68;
+    transform: translateY(-2px);
+}
+
+/* SERVIÇOS */
+.servicos {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.servicos h2 {
+    font-size: 34px;
+    margin-bottom: 45px;
+}
+
+.lista-servicos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.servico {
+    background-color: #1c1c1c;
+    padding: 35px 25px;
+    border: 1px solid #333333;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.servico:hover {
+    border-color: #D4AF37;
+    transform: translateY(-5px);
+}
+
+.servico h3 {
+    color: #D4AF37;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.servico p {
+    color: #bbbbbb;
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+.servico strong {
+    font-size: 23px;
+    color: #ffffff;
+}
+
+/* AGENDAMENTO */
+.agendamento {
+    background-color: #1c1c1c;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.agendamento h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.agendamento p {
+    color: #bbbbbb;
+    margin-bottom: 30px;
+}
+
+/* RODAPÉ */
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 8%;
+    background-color: #080808;
+    color: #aaaaaa;
+    font-size: 13px;
+}
+
+footer a {
+    color: #D4AF37;
+    text-decoration: none;
+}
+
+/* CELULARES */
+@media (max-width: 768px) {
+    .cabecalho {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .inicio {
+        padding: 80px 20px;
+    }
+
+    .inicio h1 {
+        font-size: 36px;
+    }
+
+    .lista-servicos {
+        grid-template-columns: 1fr;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+}
+
+/* PÁGINA DE AGENDAMENTO */
+.pagina-agendamento {
+    min-height: calc(100vh - 80px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 20px;
+    background: linear-gradient(180deg, #171717, #111111);
+}
+
+.formulario-agendamento {
+    width: 100%;
+    max-width: 550px;
+    background-color: #1c1c1c;
+    padding: 40px;
+    border: 1px solid #333333;
+    border-radius: 12px;
+}
+
+.formulario-agendamento h1 {
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.texto-formulario {
+    color: #bbbbbb;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+.formulario-agendamento form {
+    display: flex;
+    flex-direction: column;
+}
+
+.formulario-agendamento label {
+    margin-bottom: 8px;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.formulario-agendamento input,
+.formulario-agendamento select {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 22px;
+    background-color: #111111;
+    color: #ffffff;
+    border: 1px solid #444444;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+.formulario-agendamento input:focus,
+.formulario-agendamento select:focus {
+    outline: 2px solid #D4AF37;
+    border-color: #D4AF37;
+}
+
+.formulario-agendamento input::placeholder {
+    color: #888888;
+}
+
+.botao-formulario {
+    border: none;
+    cursor: pointer;
+    margin-top: 10px;
+    min-height: 48px;
+}
+
+.voltar {
+    display: block;
+    margin-top: 25px;
+    color: #D4AF37;
+    text-decoration: none;
+    text-align: center;
+    font-size: 14px;
+}
+
+.voltar:hover {
+    color: #f0cf68;
+}
+
+/* AJUSTES PARA CELULAR */
+@media (max-width: 600px) {
+    .formulario-agendamento {
+        padding: 28px 20px;
+    }
+
+    .formulario-agendamento h1 {
+        font-size: 27px;
+    }
+}
+
+/* TELA DE CONFIRMAÇÃO */
+.confirmacao {
+    width: 100%;
+    max-width: 600px;
+    padding: 45px 35px;
+    background-color: #1c1c1c;
+    border: 1px solid #333333;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.icone-confirmacao {
+    width: 65px;
+    height: 65px;
+    margin: 0 auto 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    background-color: #D4AF37;
+    color: #111111;
+    font-size: 38px;
+    font-weight: bold;
+}
+
+.confirmacao h1 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.texto-confirmacao {
+    color: #bbbbbb;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.resumo-agendamento {
+    background-color: #111111;
+    border: 1px solid #333333;
+    border-radius: 8px;
+    padding: 22px;
+    margin-bottom: 25px;
+    text-align: left;
+}
+
+.resumo-agendamento p {
+    color: #dddddd;
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+.resumo-agendamento p:last-child {
+    margin-bottom: 0;
+}
+
+.resumo-agendamento strong {
+    color: #D4AF37;
+}
+
+.resumo-agendamento span {
+    color: #D4AF37;
+    font-weight: bold;
+}
+
+.aviso-confirmacao {
+    color: #999999;
+    font-size: 12px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+@media (max-width: 600px) {
+    .confirmacao {
+        padding: 30px 20px;
+    }
+
+    .confirmacao h1 {
+        font-size: 26px;
+    }
+}
