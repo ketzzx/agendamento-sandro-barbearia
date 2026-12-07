@@ -380,7 +380,28 @@ footer a {
     .confirmacao {
         padding: 30px 20px;
     }
+/* Ajustes de responsividade para dispositivos móveis */
+@media (max-width: 600px) {
+    body {
+        overflow-x: hidden;
+    }
 
+    .container {
+        width: 92%;
+        padding: 15px;
+    }
+
+    button,
+    a {
+        max-width: 100%;
+    }
+
+    input,
+    select {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
     .confirmacao h1 {
         font-size: 26px;
     }
