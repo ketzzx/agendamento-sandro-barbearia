@@ -406,3 +406,9 @@ footer a {
         font-size: 26px;
     }
 }
+/* Destaque visual para navegação por teclado */
+:focus-visible {
+    outline: 3px solid #d4af37;
+    outline-offset: 3px;
+    border-radius: 4px;
+}
